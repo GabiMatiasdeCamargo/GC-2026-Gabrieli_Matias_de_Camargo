@@ -4,3 +4,6 @@
 [submodule "atividade-barbie"]
 	path = atividade-barbie
 	url = https://github.com/IsadoraArmani/GuardaRoupaBarbie.git
+[submodule "atividade-dojo"]
+	path = atividade-dojo
+	url = https://github.com/Eduard0Lopes/crud-desafio-dojo.git
