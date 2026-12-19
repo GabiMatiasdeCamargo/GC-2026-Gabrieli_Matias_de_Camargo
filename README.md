@@ -1,28 +1,25 @@
 <div align="center">
 
-# 🌸 Meus Projetos Java 🌸
+# 🌸 Geração Caldeira 2026
 
-### Geração Caldeira
-
-*Um espaço para registrar minha jornada de aprendizado em programação.*
+Meus exercícios e projetos da trilha de programação Java.
 
 </div>
 
 ---
 
-## 🤍 Sobre este repositório
+## Sobre este repositório
 
-Aqui ficarão todos os projetos que eu desenvolver durante o curso de **programação Java** no **Geração Caldeira**.
+Aqui ficam os exercícios e projetos que fiz na trilha de formação em programação Java do Geração Caldeira, que concluí em dezembro de 2026.
 
-Cada pasta traz um pouco da minha evolução: dos primeiros códigos aos desafios mais completos, com muito estudo, prática e dedicação.
+Tem desde os primeiros códigos até projetos maiores, como um de orientação a objetos inspirado em Stardew Valley. Deixei tudo aqui pra poder voltar depois e ver o quanto evoluí.
 
-## 🎀 O que você vai encontrar aqui
+## O que tem aqui
 
-- 💻 Exercícios e desafios do curso
-- 📚 Projetos práticos em Java
-- 🌱 Registros da minha evolução como desenvolvedora
+- Exercícios e desafios do curso
+- Projetos práticos em Java
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 ![Java](https://img.shields.io/badge/Java-E8A0B4?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-D8B4A0?style=for-the-badge&logo=springboot&logoColor=white)
@@ -33,19 +30,11 @@ Cada pasta traz um pouco da minha evolução: dos primeiros códigos aos desafio
 ![Git](https://img.shields.io/badge/Git-E8A0B4?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-D8B4A0?style=for-the-badge&logo=github&logoColor=white)
 
-## 👩‍💻 Sobre mim
+## Quem fez
 
-Sou **Gabrieli Matias de Camargo**, estudante de Análise e Desenvolvimento de Sistemas, formada em Eletrônica pela Fundação Liberato, com foco em **backend** e **cibersegurança**.
+Sou a Gabrieli Matias de Camargo, estudante de Análise e Desenvolvimento de Sistemas e formada em Eletrônica pela Fundação Liberato. Quero trabalhar com **backend** e **cibersegurança**.
 
-## 📬 Vamos nos conectar?
+## Contato
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-D8B4A0?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabrielidecamargo)
 [![Email](https://img.shields.io/badge/Email-E8A0B4?style=for-the-badge&logo=gmail&logoColor=white)](mailto:matiasdecamargogabrieli@gmail.com)
-
----
-
-<div align="center">
-
-✨ *Aprendendo, construindo e evoluindo a cada linha de código.* ✨
-
-</div>
