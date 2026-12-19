@@ -1,3 +1,6 @@
 [submodule "pokemon"]
 	path = pokemon
 	url = https://github.com/GabiMatiasdeCamargo/Pokemon
+[submodule "atividade-barbie"]
+	path = atividade-barbie
+	url = https://github.com/IsadoraArmani/GuardaRoupaBarbie.git
