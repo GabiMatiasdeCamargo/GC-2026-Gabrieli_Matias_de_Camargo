@@ -7,3 +7,6 @@
 [submodule "atividade-dojo"]
 	path = atividade-dojo
 	url = https://github.com/Eduard0Lopes/crud-desafio-dojo.git
+[submodule "desafioGC-Mcdonalds"]
+	path = desafioGC-Mcdonalds
+	url = https://github.com/EduCoderJ/CodeWatch---MC.git
